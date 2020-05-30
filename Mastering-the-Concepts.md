@@ -15,7 +15,7 @@ Notes from the linked in course Data Science Foundations: Data Engineering, give
   * Apps [APIs]
   * Data Science [Tools / Machine Learning]
 
-img
+<img src="/ignacio-alorre/Data-Engineer/blob/master/_img/de1.png" alt="de1" width="800"/>
 
 **<u>Data Hub</u>**
 
@@ -45,7 +45,7 @@ img
 * **Contain Attributes**: Names of things, categories...
 * **Slice and Dice**: Means using a dimension value to filter the data
 
-img
+<img src="/ignacio-alorre/Data-Engineer/blob/master/_img/de2.png" alt="de2" width="800"/>
 
 We can see in the middle we have the Facts table and one join away we have all the attributes we may need to enrich the Fact elements with a dimension.
 
@@ -675,7 +675,7 @@ select  RowID,
 
 Loading the star schema
 
-img
+<img src="/ignacio-alorre/Data-Engineer/blob/master/_img/de1.png" alt="de1" width="800"/>
 
 ### Loading Dimensional tables
 
