@@ -385,8 +385,23 @@ Use popular container service like Dockers to develop the data pipelines and iso
 
 Do not perform any operation on the data that is not distributed and parallel-ized. For example, one common mistake people do is they would run the core transformation in SQL (which is distributed) and then store the resulting output into a file using a single threaded application call. A better approach would be to create the file using the database CTAS operation and specifying your file parameters.
 
+### Approximation Algorithms
 
+Use approximation algorithms where speed is of essence and the user is okay with small margin of error in the output. Databases like Snowflake, Presto provide these sort of approximate functions built into SQL. They reduce the query time on a large dataset significantly
 
+## Security
+
+Best practices for building security framework for Big Data Ecosystem:
+* Always encrypt the data in transit and at rest
+* All users should have their own access ids with limited read access to production.
+* Only the process ids should have read/write access to prod. The process ids should be directly configured into the job orchestration tool
+* Always implement backup at a remote location and plan for High Availability & Disaster Recovery (HA/DR) framework
+* Use specialized tools to audit & handle personally identifiable information (PII)
+* Control data access through views, don’t expose the core tables directly
+* Use & leverage centralized data catalogs
+* The cloud data center should be fortified using VPC and other cloud vendor’s best recommendations
+* Always test for SQL injections, DoS and other common threat vectors
+* All API calls should be wrapped by authentication key
 
 **Sources**
 
