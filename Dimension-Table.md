@@ -66,3 +66,4 @@ Static dimensions are not extracted from the original data source, but are creat
 **Sources**
 
 * http://dwhlaureate.blogspot.com/2013/08/types-of-dimensions.html?_sm_au_=iVV1qjnsFnvF1WRjJf17vK0T8QQJ4
+* https://www.edureka.co/blog/types-of-dimension-table/
