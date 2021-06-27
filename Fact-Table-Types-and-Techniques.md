@@ -1,12 +1,12 @@
 ## Fundamentals
 
-### Fact Table Structure
+### <u>Fact Table Structure</u>
 
 A fact table contains the numeric measures produced by an operational measurement event in the real world. At the lowest grain, a fact table row **corresponds to a measurement event** and vice versa. Thus the fundamental design of a fact table is entirely based on a physical activity and is not inﬂuenced by the eventual reports that may be produced. 
 
 In addition to numeric measures, a **fact table always contains foreign keys** for each of **its associated dimensions**, as well as **optional degenerate dimension keys and date/time stamps**. Fact tables are the primary target of computations and dynamic aggregations arising from queries.
 
-### Additive, Semi-Additive and Non-Additive Facts
+### <u>Additive, Semi-Additive and Non-Additive Facts</u>
 
 The numeric measures in a fact table fall into three categories:
 
@@ -14,7 +14,7 @@ The numeric measures in a fact table fall into three categories:
 * **Semi-Additive** measures can be summed across some dimensions, but not all; balance amounts are common semi-additive facts because they are additive across all dimensions except time. 
 * **Non-Additive**, such as ratios, are the last group. A good approach for non-additive facts is, where possible, to store the fully additive components  of the non-additive measure and sum these components into the ﬁnal answer set before calculating the ﬁnal non-additive fact. This ﬁnal calculation is often done in the BI layer or OLAP cube.
 
-### Nulls in Fact Tables
+### <u>Nulls in Fact Tables</u>
 
 Null-valued measurements behave gracefully in fact tables. The aggregate functions (SUM, COUNT, MIN, MAX, and AVG) all do the “right thing” with null facts. However, nulls must be avoided in the fact table’s foreign keys because these nulls would automatically cause a referential integrity violation. Rather than a null foreign key, the associated dimension table must have a default row (and surrogate key) representing the unknown or not applicable condition.
 
